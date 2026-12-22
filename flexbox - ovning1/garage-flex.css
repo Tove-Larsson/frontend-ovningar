@@ -1,0 +1,39 @@
+.garage-container {
+      background-color: #777b7e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      border: 5px solid #292d30;
+      border-radius: 10px;
+    }
+
+    .garage-floor {
+      background-color: #55595c;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 15px;
+      padding: 10px;
+      border: 2px solid #292d30;
+      border-radius: 5px;
+      justify-content: space-evenly;
+    }
+
+    .parking-spot {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 170px;
+      height: 120px;
+      border: 3px dotted #f5c542;
+      border-radius: 4px;
+      background-color: #62676a;
+    }
+
+    .car {
+      font-size: 55px;
+    }
