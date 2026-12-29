@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SmartParking admin dashboard for garage staff"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+    <link rel="icon" href="data:," />
+    <title>SmartParking - Admin</title>
+  </head>
+  <body class="flex min-h-screen flex-col text-gray-900">
+    <header class="bg-gray-800 p-4 text-white">
+      <h1 class="text-2xl font-medium">SmartParking Admin</h1>
+    </header>
+
+    <div class="flex flex-1 flex-col md:flex-row">
+      <nav
+        class="border-b md:border-r md:border-b-0 border-gray-200 bg-gray-50 p-4 md:w-1/4 lg:w-1/6"
+        aria-label="Main menu"
+      >
+        <ul class="flex flex-col gap-2">
+          <li>
+            <a
+              class="block rounded-md bg-blue-700 px-4 py-2 text-white"
+              href="#"
+              aria-current="page"
+              >Overview (Dashboard)</a
+            >
+          </li>
+          <li>
+            <a class="block rounded-md px-4 py-2 hover:bg-gray-200" href="#"
+              >Camera views</a
+            >
+          </li>
+          <li>
+            <a class="block rounded-md px-4 py-2 hover:bg-gray-200" href="#"
+              >Price settings</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <main class="min-w-0 flex-1 p-4">
+        <section>
+          <h2 class="mb-4 text-2xl font-medium">Garage plan A - Status</h2>
+          <div class="grid gap-4 md:grid-cols-3">
+            <div
+              class="rounded-md border border-l-4 border-gray-200 border-l-blue-700 p-4"
+            >
+              <p class="text-sm font-bold uppercase text-gray-600">
+                Revenue today
+              </p>
+              <p class="text-3xl font-bold">5,600 SEK</p>
+            </div>
+            <div
+              class="rounded-md border border-l-4 border-gray-200 border-l-blue-700 p-4"
+            >
+              <p class="text-sm font-bold uppercase text-gray-600">
+                Current occupancy
+              </p>
+              <p class="text-3xl font-bold">89%</p>
+            </div>
+            <div
+              class="flex items-center justify-between gap-2 rounded-md border border-l-4 border-gray-200 border-l-red-700 p-4"
+            >
+              <div>
+                <p class="text-sm font-bold uppercase text-gray-600">
+                  Reported spots
+                </p>
+                <p class="text-3xl font-bold">1</p>
+              </div>
+              <span
+                class="rounded-md bg-red-700 px-2 py-1 text-xs font-bold text-white"
+                >Action required</span
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-6">
+          <h2 class="mb-2 text-xl font-medium">Recent activity</h2>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left whitespace-nowrap">
+              <thead class="border-b-2 border-gray-300">
+                <tr>
+                  <th scope="col" class="p-2">Reg. no.</th>
+                  <th scope="col" class="p-2">Time (in)</th>
+                  <th scope="col" class="p-2">Spot</th>
+                  <th scope="col" class="p-2">Status</th>
+                </tr>
+              </thead>
+              <tbody
+                class="divide-y divide-gray-200 *:odd:bg-gray-100 *:hover:bg-gray-200"
+              >
+                <tr>
+                  <th scope="row" class="p-2">BUF-263</th>
+                  <td class="p-2">20:20</td>
+                  <td class="p-2">03</td>
+                  <td class="p-2">
+                    <span
+                      class="rounded-md bg-green-800 px-2 py-1 text-xs font-bold text-white"
+                      >Active</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="p-2">BAC-674</th>
+                  <td class="p-2">16:34</td>
+                  <td class="p-2">02</td>
+                  <td class="p-2">
+                    <span
+                      class="rounded-md bg-gray-600 px-2 py-1 text-xs font-bold text-white"
+                      >Completed</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="p-2">ABC-123</th>
+                  <td class="p-2">14:22</td>
+                  <td class="p-2">01</td>
+                  <td class="p-2">
+                    <span
+                      class="rounded-md bg-green-800 px-2 py-1 text-xs font-bold text-white"
+                      >Active</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="p-2">HYT-061</th>
+                  <td class="p-2">09:18</td>
+                  <td class="p-2">05</td>
+                  <td class="p-2">
+                    <span
+                      class="rounded-md bg-green-800 px-2 py-1 text-xs font-bold text-white"
+                      >Active</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="p-2">ITF-243</th>
+                  <td class="p-2">06:38</td>
+                  <td class="p-2">04</td>
+                  <td class="p-2">
+                    <span
+                      class="rounded-md bg-green-800 px-2 py-1 text-xs font-bold text-white"
+                      >Active</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="mt-6">
+          <h2 class="mb-2 text-xl font-medium">Current error reports</h2>
+          <ul class="rounded-md border border-gray-200">
+            <li class="flex flex-wrap items-center justify-between gap-2 p-3">
+              <span
+                ><strong class="text-red-700">Spot 10:</strong> Charging station
+                out of order (lost a fight with an SUV).</span
+              >
+              <button
+                type="button"
+                class="cursor-pointer rounded-md bg-red-700 px-4 py-2 text-white hover:bg-red-800"
+                onclick="document.getElementById('resolveModal').showModal()"
+              >
+                Mark as resolved
+              </button>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <footer class="bg-gray-800 p-2 text-center text-white">
+      <p>&copy; 2026 SmartParking AB - Internal control</p>
+    </footer>
+
+    <dialog
+      id="resolveModal"
+      class="m-auto w-[min(30rem,90vw)] rounded-lg p-0 backdrop:bg-black/50"
+      aria-labelledby="resolveTitle"
+    >
+      <form method="dialog">
+        <div
+          class="flex items-center justify-between border-b border-gray-200 p-4"
+        >
+          <h2 id="resolveTitle" class="text-xl font-medium">
+            Confirm resolved
+          </h2>
+          <button
+            class="cursor-pointer text-2xl text-gray-600"
+            aria-label="Close"
+          >
+            &times;
+          </button>
+        </div>
+        <p class="p-4">Do you want to mark this spot as resolved?</p>
+        <div class="flex justify-end gap-2 border-t border-gray-200 p-4">
+          <button
+            class="cursor-pointer rounded-md bg-gray-600 px-4 py-2 text-white"
+          >
+            Cancel
+          </button>
+          <button
+            class="cursor-pointer rounded-md bg-red-700 px-4 py-2 text-white"
+          >
+            Confirm
+          </button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

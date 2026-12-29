@@ -1,6 +1,6 @@
 # SmartParking Admin Dashboard
 
-Övning 4 i frontend-utveckling: en responsiv instrumentpanel för garagepersonal, byggd med Bootstrap 5.
+Övning 4 i frontend-utveckling: en responsiv instrumentpanel för garagepersonal, byggd i två varianter, med Bootstrap 5 och med Tailwind CSS.
 
 ## Funktioner
 
@@ -9,29 +9,57 @@
 - Responsiv tabell med de fem senaste parkeringarna och statusbadges
 - Lista över felanmälningar med en bekräftelsemodal (endast gränssnitt, inga data ändras)
 
-## Byggd med
+## Bootstrap
+
+### Byggd med
 
 - HTML5 med semantiska element (`header`, `nav`, `main`, `footer`)
 - Bootstrap 5.3.3 via CDN
 
-## Skärmbilder
+### Skärmbilder
 
-### Instrumentpanelen
+#### Instrumentpanelen
 
-![Översikt över instrumentpanelen](../screenshots/ovning4result.png)
+![Översikt över instrumentpanelen, Bootstrap](../screenshots/ovning4result.png)
 
-### Bekräftelsemodalen
+#### Bekräftelsemodalen
 
-![Modal som ber om bekräftelse på reparationen](../screenshots/ovning4modal.png)
+![Modal som ber om bekräftelse på reparationen, Bootstrap](../screenshots/ovning4modal.png)
 
-### Lighthouse
+#### Lighthouse
 
-![Resultat från Lighthouse-testet](../screenshots/ovning4lighthouse.png)
+![Resultat från Lighthouse-testet, Bootstrap](../screenshots/ovning4lighthouse.png)
 
-### Vy i mobilen
+#### Vy i mobilen
 
-![Mobilvy](../screenshots/ovning4mobile.png)
+![Mobilvy, Bootstrap](../screenshots/ovning4mobile.png)
+
+## Tailwind CSS
+
+### Byggd med
+
+- HTML5 med semantiska element (`header`, `nav`, `main`, `footer`)
+- Tailwind CSS v4 via CDN
+- Det inbyggda elementet `<dialog>` för bekräftelsemodalen
+
+### Skärmbilder
+
+#### Instrumentpanelen
+
+![Översikt över instrumentpanelen, Tailwind](../screenshots/ovning4tailwindresult.png)
+
+#### Bekräftelsemodalen
+
+![Modal som ber om bekräftelse på reparationen, Tailwind](../screenshots/ovning4tailwindmodal.png)
+
+#### Lighthouse
+
+![Resultat från Lighthouse-testet, Tailwind](../screenshots/ovning4tailwindlighthouse.png)
+
+#### Vy i mobilen
+
+![Mobilvy, Tailwind](../screenshots/ovning4tailwindmobile.png)
 
 ## Så kör du projektet
 
-Öppna HTML-filen i en webbläsare. Internetanslutning krävs för att Bootstrap ska laddas.
+Öppna HTML-filen för den variant du vill se i en webbläsare. Internetanslutning krävs för att Bootstrap eller Tailwind ska laddas.
